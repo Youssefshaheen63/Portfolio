@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  devIndicators: false,
   partialPrefetching: true,
   turbopack: {
     rules: {
@@ -14,6 +15,10 @@ const nextConfig: NextConfig = {
         as: "*.css",
       },
     },
+  },
+  images: {
+    qualities: [75, 90],
+    remotePatterns: [{ protocol: "https", hostname: "i.scdn.co" }],
   },
 };
 
