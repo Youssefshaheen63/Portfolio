@@ -1,6 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+
+export const viewport: Viewport = { themeColor: "#212529" };
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
