@@ -7,7 +7,7 @@ import { IoDocumentText } from "react-icons/io5";
 import AppShell from "./AppShell";
 import { usePhone } from "./PhoneContext";
 
-const PDF = "/youssef-mohamed-resume.pdf";
+const PDF = "/youssef_mohamed_resume.pdf";
 
 const stats = [
   { top: "GPA", value: "3.71", bottom: "out of 4.0" },
