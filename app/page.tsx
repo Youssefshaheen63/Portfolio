@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import Device from "@/components/Device";
 import Screen from "@/components/Screen";
 
@@ -7,6 +8,7 @@ export default function Home() {
       <Device>
         <Screen />
       </Device>
+      <Analytics />
     </main>
   );
 }
